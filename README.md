@@ -2,7 +2,7 @@
 
 ## Mediroza General Hospital – Penetration Testing Assessment
 
-**Student Name:** Muhammad Akram  
+**Name:** Muhammad Akram  
 **Batch:** B084  
 **Project:** Week 4 – Mediroza General Hospital
 
@@ -36,7 +36,7 @@ The initial assessment involved examining the website and identifying publicly a
 
 ![Robots.txt](w4s1.PNG)
 
-![Patient Portal Reports](screenshots/02-patient-portal-reports.png)
+![Patient Portal Reports](w4s2.png)
 
 ---
 
@@ -51,7 +51,8 @@ This milestone focused on examining the three downloaded patient report PDF file
 
 **Evidence:**
 
-![PDF Password Prompt](screenshots/04-encrypted-pdf-password-prompt.png)
+![PDF Password Prompt](w4s3.png)
+![PDF Password Crack](w4s4.png)
 
 **Note:** The screenshot documents the password prompt; it does not independently prove successful recovery of all three PDF files.
 
@@ -84,6 +85,24 @@ The report includes:
 - Recommendations and Remediation
 
 ---
+---
+
+## Final Penetration Testing Report
+
+The complete penetration testing report prepared for the Mediroza General Hospital assessment is included in this repository.
+
+**Report File:**  
+[Download/View Penetration Testing Report](Mediroza_Week4_Penetration_Testing_Report_Muhammad_Akram_Updated)
+
+The report covers:
+
+- Executive Summary
+- Scope and Methodology
+- Findings and Proof of Exploitation
+- Risk Ratings (Critical, High, Medium, Low)
+- Recommendations and Remediation
+
+The report provides the final documentation of the Week 4 project findings and assessment activities.
 
 ## Screenshots
 
