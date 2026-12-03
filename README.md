@@ -93,7 +93,7 @@ The report includes:
 The complete penetration testing report prepared for the Mediroza General Hospital assessment is included in this repository.
 
 **Report File:**  
-[Download/View Penetration Testing Report](Mediroza_Week4_Penetration_Testing_Report_Muhammad_Akram_Updated)
+[Download/View Penetration Testing Report](Mediroza_Week4_Penetration_Testing_Report_Muhammad_Akram_Updated.docx)
 
 The report covers:
 
