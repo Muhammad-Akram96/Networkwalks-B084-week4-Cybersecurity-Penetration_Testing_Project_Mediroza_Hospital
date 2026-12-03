@@ -36,7 +36,7 @@ The initial assessment involved examining the website and identifying publicly a
 
 ![Robots.txt](w4s1.PNG)
 
-![Patient Portal Reports](w4s2.png)
+![Patient Portal Reports](w4s2.PNG)
 
 ---
 
@@ -51,8 +51,9 @@ This milestone focused on examining the three downloaded patient report PDF file
 
 **Evidence:**
 
-![PDF Password Prompt](w4s3.png)
-![PDF Password Crack](w4s4.png)
+![PDF Password Prompt](w4s3.PNG)
+
+![PDF Password Crack](w4s4.PNG)
 
 **Note:** The screenshot documents the password prompt; it does not independently prove successful recovery of all three PDF files.
 
