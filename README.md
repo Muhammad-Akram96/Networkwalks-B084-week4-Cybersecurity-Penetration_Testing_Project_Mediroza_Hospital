@@ -34,7 +34,7 @@ The initial assessment involved examining the website and identifying publicly a
 
 **Evidence:**
 
-![Robots.txt](screenshots/01-robots-txt.png)
+![Robots.txt](w4s1.PNG)
 
 ![Patient Portal Reports](screenshots/02-patient-portal-reports.png)
 
